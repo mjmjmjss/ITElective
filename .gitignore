@@ -1,0 +1,37 @@
+# Python and local environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Reflex build output and runtime state
+.web/
+.states/
+reflex.lock/
+*.log
+
+# Private uploads and local configuration
+uploaded_files/
+.env
+.env.*
+!.env.example
+credentials.json
+service-account*.json
+firebase-service-account*.json
+*.pem
+*.p12
+*.pfx
+*.key
+*.jks
+*.keystore
+
+# Temporary and build artifacts
+*.tmp
+*.temp
+*.bak
+*.swp
+dist/
+build/

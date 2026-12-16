@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "reflex-docs": {
+      "commit": "e1ca430f8c09913a50405e733a8f1ef988e0f2e1",
+      "computedHash": "ce891bea3d0fc773702fd190858e2b7ca46427d33e687e663b9fe4cee85af6c9",
+      "skillPath": "skills/reflex-docs/SKILL.md",
+      "source": "reflex-dev/agent-skills",
+      "sourceType": "github"
+    },
+    "reflex-process-management": {
+      "commit": "e1ca430f8c09913a50405e733a8f1ef988e0f2e1",
+      "computedHash": "49dfddfae4dec134be7134df1963a89c35854ea3a2cb5bfd3f43af1b8f145160",
+      "skillPath": "skills/reflex-process-management/SKILL.md",
+      "source": "reflex-dev/agent-skills",
+      "sourceType": "github"
+    },
+    "setup-python-env": {
+      "commit": "e1ca430f8c09913a50405e733a8f1ef988e0f2e1",
+      "computedHash": "33ce3d41f642721b53715f53d2c696696f50571284dbaab1138da04f49d56632",
+      "skillPath": "skills/setup-python-env/SKILL.md",
+      "source": "reflex-dev/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
